@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Someone Special ❤️</title>
+<style>
+    body{
+        background:#ffc0cb;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        font-family: Arial, sans-serif;
+    }
+
+    .card{
+        background:white;
+        padding:40px;
+        border-radius:20px;
+        text-align:center;
+        box-shadow:0 0 20px rgba(0,0,0,0.2);
+    }
+
+    button{
+        padding:15px 30px;
+        font-size:18px;
+        border:none;
+        border-radius:25px;
+        cursor:pointer;
+        margin:10px;
+    }
+
+    #yes{
+        background:red;
+        color:white;
+    }
+
+    #no{
+        background:gray;
+        color:white;
+        position:absolute;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>Are you sure 😡?</h2>
+    <p>I want to spend every second with you ❤️</p>
+
+    <button id="yes" onclick="yesClicked()">YES</button>
+    <button id="no" onmouseover="moveButton()">NO</button>
+</div>
+
+<script>
+function yesClicked(){
+    alert("Yayyyy ❤️ I Love You!");
+}
+
+function moveButton(){
+    let button = document.getElementById("no");
+    button.style.top = Math.random()*400 + "px";
+    button.style.left = Math.random()*400 + "px";
+}
+</script>
+
+</body>
+</html>
